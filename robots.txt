@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /api/
+Disallow: /files/
 Sitemap: https://superiorsecurity.us.com/sitemap.xml
