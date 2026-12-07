@@ -1,0 +1,111 @@
+/* Homepage offer treatment. Shared colors and typography remain in styles.css. */
+.home-offer-hero::before {
+  background: linear-gradient(90deg, rgba(8, 20, 38, .97) 0%, rgba(8, 20, 38, .89) 43%, rgba(8, 20, 38, .32) 79%, rgba(8, 20, 38, .06) 100%);
+}
+
+.home-offer-hero .hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr);
+  align-items: center;
+  gap: clamp(36px, 5vw, 70px);
+  padding-block: clamp(58px, 7vw, 90px);
+}
+
+.home-offer-hero .hero-copy {
+  max-width: 715px;
+}
+
+.home-offer-hero h1 {
+  max-width: 700px;
+  font-size: clamp(35px, 4vw, 52px);
+  line-height: 1.08;
+}
+
+.home-offer-hero .offer-value {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 4px 0 20px;
+  padding: 7px 12px;
+  border: 1px solid rgba(245, 184, 77, .55);
+  border-radius: 6px;
+  background: rgba(11, 28, 51, .65);
+  color: #fff4db;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+
+.home-offer-hero .offer-value span {
+  color: var(--amber);
+}
+
+.home-offer-hero .lede {
+  max-width: 610px;
+  margin-top: 18px;
+  font-size: 17px;
+}
+
+.home-offer-hero .hero-actions {
+  margin-top: 26px;
+}
+
+.home-offer-hero .hero-offer-terms {
+  max-width: 610px;
+  margin-top: 20px;
+  color: #e0e8f3;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.home-offer-hero .hero-offer-terms a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.home-offer-hero .hero-points {
+  margin-top: 22px;
+}
+
+.home-quote-card {
+  padding: clamp(26px, 3.2vw, 38px);
+  border: 1px solid rgba(255, 255, 255, .65);
+  border-radius: 16px;
+  background: #fff;
+  color: var(--body);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .28);
+}
+
+.home-quote-card .kicker { margin-bottom: 10px; }
+.home-quote-card h2 { color: var(--ink); font-size: clamp(26px, 2.4vw, 32px); }
+.home-quote-card .btn { margin-top: 24px; }
+.home-quote-call { margin-top: 17px; text-align: center; font-size: 15px; }
+.home-quote-call a { color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+.home-steps { padding-block: 54px; background: var(--paper); }
+.home-steps-heading { margin-bottom: 24px; }
+.home-steps-heading .kicker { margin-bottom: 8px; }
+.home-steps-heading h2 { font-size: clamp(25px, 2.6vw, 34px); }
+.home-step-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.home-step-grid li { display: flex; align-items: flex-start; gap: 15px; padding: 23px; border: 1px solid #e3ddd0; border-radius: 10px; background: var(--white); }
+.home-step-icon { display: grid; flex: none; place-items: center; width: 42px; height: 42px; border-radius: 9px; background: var(--night); color: var(--amber); }
+.home-step-grid h3 { font-size: 17px; }
+.home-step-grid p { margin-top: 8px; font-size: 14px; line-height: 1.55; }
+.home-step-grid p a { color: var(--blue); font-weight: 700; }
+.home-steps > .wrap > .text-link { margin-top: 20px; }
+
+@media (max-width: 900px) {
+  .home-offer-hero::before { background: linear-gradient(180deg, rgba(8, 20, 38, .94) 0%, rgba(8, 20, 38, .86) 60%, rgba(8, 20, 38, .65) 100%); }
+  .home-offer-hero .hero-inner { grid-template-columns: 1fr; }
+  .home-quote-card { max-width: 620px; }
+  .home-step-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .home-offer-hero .hero-inner { padding-block: 54px 60px; }
+  .home-offer-hero .offer-value { font-size: 14px; }
+  .home-offer-hero .hero-offer-terms { font-size: 12.5px; }
+}

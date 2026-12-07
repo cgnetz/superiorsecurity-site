@@ -1,0 +1,40 @@
+/* Commercial and Builder Program contact form. */
+.contact-form-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr);
+  gap: clamp(30px, 5vw, 64px);
+  align-items: start;
+}
+.contact-form-intro { margin-top: 16px; font-size: 17px; }
+.contact-form-alternative { margin-top: 24px; }
+.contact-form-alternative a, .contact-privacy a, .contact-noscript a {
+  color: var(--blue);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.business-contact-form {
+  padding: clamp(24px, 3.5vw, 36px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: 0 14px 36px rgba(11, 28, 51, .06);
+}
+.contact-required { margin-bottom: 18px; color: var(--muted); font-size: 13px; }
+.business-contact-form textarea { min-height: 130px; }
+.business-contact-form .consent { margin-top: 18px; }
+.contact-privacy { margin-bottom: 18px; color: var(--muted); font-size: 13px; }
+.contact-status { margin: 0 0 16px; padding: 12px 14px; border-radius: 8px; font-size: 14px; font-weight: 600; }
+.contact-status[data-state="success"] { border-left: 4px solid #1c7b45; background: #e9f8ee; color: #155c33; }
+.contact-status[data-state="error"] { border-left: 4px solid #bc3c23; background: #fff1ed; color: #81250f; }
+.contact-status[data-state="sending"] { background: var(--blue-soft); color: var(--ink); }
+.business-contact-form button:disabled { cursor: not-allowed; opacity: .65; }
+.contact-noscript { margin-top: 16px; font-size: 14px; }
+
+@media (max-width: 900px) {
+  .contact-form-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .business-contact-form .btn { width: 100%; }
+}
